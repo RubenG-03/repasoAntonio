@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem
+        id="estate_menu_root"
+        name="Inmobiliaria" />
+
+    <menuitem
+        id="estate_menu_properties"
+        name="Propiedades"
+        parent="estate_menu_root" />
+
+    <menuitem
+        id="estate_menu_advertisements"
+        name="Anuncios"
+        parent="estate_menu_properties"
+        action="estate_property_model_action" />
+
+
+    <menuitem
+        id="estate_menu_settings"
+        name="Settings"
+        parent="estate_menu_root" />
+
+    <menuitem
+        id="estate_menu_property_types"
+        name="Property Types"
+        parent="estate_menu_settings"
+        action="estate_property_type_model_action" />
+
+    <menuitem
+        id="estate_menu_property_tags"
+        name="Property Tags"
+        parent="estate_menu_settings"
+        action="estate_property_tag_model_action" />
+
+</odoo>
